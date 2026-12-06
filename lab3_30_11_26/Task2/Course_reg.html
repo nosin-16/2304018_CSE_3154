@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="UTF-8">
+<title>Course Registration | Humyra Tasnim</title>
+</head>
+<body>
+<h2>Course Registration Form: 3rd Year Odd Semester, ETE, RUET</h2>
+
+<form action="course_reg_confirm.html" method="get">
+
+<fieldset>
+<legend>Student Information</legend>
+<label for="fullname">Full name:</label>
+<input type="text" id="fullname" name="fullname" minlength="5" required>
+<br>
+<label for="roll">Roll:</label>
+<input type="text" id="roll" name="roll" required pattern="[0-9]{7}" title="Roll must be exactly 7 digits" placeholder="2304018">
+<br>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required>
+<br>
+<label for="mobile">Mobile number:</label>
+<input type="tel" id="mobile" name="mobile" required pattern="01[0-9]{9}" title="Mobile number must be 11 digits and start with 01" placeholder="01712345678">
+<br>
+<label for="session">Academic session:</label>
+<select id="session" name="session" required>
+<option value=""></option>
+<option value="2021-2022">2021-2022</option>
+<option value="2022-2023">2022-2023</option>
+<option value="2023-2024">2023-2024</option>
+<option value="2024-2025">2024-2025</option>
+</select>
+<p>Registration type:</p>
+<label><input type="radio" name="regtype" value="regular" required> Regular</label>
+<label><input type="radio" name="regtype" value="backlog"> Backlog/Improvement</label>
+</fieldset>
+
+<fieldset>
+<legend>Course Selection</legend>
+<table border="1">
+<caption>Courses to be registered in this semester</caption>
+<thead>
+<tr>
+<th scope="col">Select</th>
+<th scope="col">Course Code</th>
+<th scope="col">Course Title</th>
+<th scope="col">Type</th>
+<th scope="col">Credit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><input type="checkbox" id="c3111" name="course" value="ETE 3111"></td>
+<td><label for="c3111">ETE 3111</label></td>
+<td>Digital Communication</td>
+<td rowspan="5">Theory</td>
+<td>3.00</td>
+</tr>
+<tr>
+<td><input type="checkbox" id="c3113" name="course" value="ETE 3113"></td>
+<td><label for="c3113">ETE 3113</label></td>
+<td>Microwave Engineering</td>
+<td>3.00</td>
+</tr>
+<tr>
+<td><input type="checkbox" id="c3115" name="course" value="ETE 3115"></td>
+<td><label for="c3115">ETE 3115</label></td>
+<td>Numerical Methods in Engineering</td>
+<td>3.00</td>
+</tr>
+<tr>
+<td><input type="checkbox" id="c3117" name="course" value="ETE 3117"></td>
+<td><label for="c3117">ETE 3117</label></td>
+<td>Control System</td>
+<td>3.00</td>
+</tr>
+<tr>
+<td><input type="checkbox" id="c3153" name="course" value="EEE 3153"></td>
+<td><label for="c3153">EEE 3153</label></td>
+<td>Power System</td>
+<td>3.00</td>
+</tr>
+<tr>
+<td><input type="checkbox" id="c3112" name="course" value="ETE 3112"></td>
+<td><label for="c3112">ETE 3112</label></td>
+<td>Sessional Based on ETE 3111</td>
+<td rowspan="6">Sessional</td>
+<td>0.75</td>
+</tr>
+<tr>
+<td><input type="checkbox" id="c3114" name="course" value="ETE 3114"></td>
+<td><label for="c3114">ETE 3114</label></td>
+<td>Sessional Based on ETE 3113</td>
+<td>0.75</td>
+</tr>
+<tr>
+<td><input type="checkbox" id="c3116" name="course" value="ETE 3116"></td>
+<td><label for="c3116">ETE 3116</label></td>
+<td>Sessional Based on ETE 3115</td>
+<td>0.75</td>
+</tr>
+<tr>
+<td><input type="checkbox" id="c3118" name="course" value="ETE 3118"></td>
+<td><label for="c3118">ETE 3118</label></td>
+<td>Sessional Based on ETE 3117</td>
+<td>0.75</td>
+</tr>
+<tr>
+<td><input type="checkbox" id="e3154" name="course" value="EEE 3154"></td>
+<td><label for="e3154">EEE 3154</label></td>
+<td>Sessional Based on EEE 3153</td>
+<td>0.75</td>
+</tr>
+<tr>
+<td><input type="checkbox" id="s3154" name="course" value="CSE 3154"></td>
+<td><label for="s3154">CSE 3154</label></td>
+<td>Web Programming</td>
+<td>1.50</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<td colspan="4">Maximum credit of this semester</td>
+<td>20.25</td>
+</tr>
+</tfoot>
+</table>
+</fieldset>
+
+<button type="submit">Register</button>
+</form>
+</body>
+</html>
